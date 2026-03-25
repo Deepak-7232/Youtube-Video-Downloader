@@ -1,0 +1,21 @@
+
+> youtube-downloader-studio@1.0.0 dev
+> concurrently "npm run dev --workspace server" "npm run dev --workspace client"
+
+[0] 
+[0] > downloader-server@1.0.0 dev
+[0] > node --watch src/server.js
+[0] 
+[1] 
+[1] > downloader-client@1.0.0 dev
+[1] > vite
+[1] 
+[0] Server listening on http://localhost:5000
+[1] 
+[1]   [32m[1mVITE[22m v8.0.2[39m  [2mready in [0m[1m479[22m[2m[0m ms[22m
+[1] 
+[1]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[1] [2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[0] Restarting 'src/server.js'
+[0] Server listening on http://localhost:5000
+[1] [2m7:45:47 pm[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
